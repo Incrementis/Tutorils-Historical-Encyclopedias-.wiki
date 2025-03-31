@@ -7,7 +7,16 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 [🇩🇪](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/wiki/Modification#deutsch-)
 
 # English 🇬🇧 
+## THE:History of Drow, THE:History of the North, THE:History of Shadowdale and THE:History of Waterdeep
+### Description images
+* Description image consists of [2 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Drow_description_image.png)(THE:History of Drow)
+* Description image consists of [10 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/North_description_image.png)(THE:History of the North)
+* Description image consists of [13 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Shadowdale_description_image.png)(THE:History of Shadowdale)
+* Description image consists of [6 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Waterdeep_description_image.png)(THE:History of Waterdeep)
 
+
+
+Click on the flag to read the English description: 
 
 [🇬🇧](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/wiki/Modification#english-)
 
