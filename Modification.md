@@ -7,7 +7,7 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 [🇩🇪](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/wiki/Modification#deutsch-)
 
 # English 🇬🇧 
-## THE:History of Drow
+## THE:History of the Drow
 
 ![Missing "drow_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png)<br>
 **Charge abilities:** Infravision once per day
