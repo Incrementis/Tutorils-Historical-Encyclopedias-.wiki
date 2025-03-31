@@ -7,23 +7,26 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 [🇩🇪](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/wiki/Modification#deutsch-)
 
 # English 🇬🇧 
-## THE:History of Drow, THE:History of the North, THE:History of Shadowdale and THE:History of Waterdeep
+## THE:History of Drow
 
 ![Missing "drow_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png)<br>
 **Charge abilities:** Infravision once per day
 
 Upon the casting of this spell the recipient gains the ability to see with infravision, just as an elf or a dwarf would. This effect lasts for the duration of the spell or until dispelled.<br>
 
+## THE:History of the North
 ![Missing "north_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/north_encyclopedia.png)<br>
 **Charge abilities:** Clairvoyance once per day
 
 The Clairvoyance spell empowers the wizard to see in his/her mind the geographical features and buildings of the region he/she is currently exploring. It extends to a great range, but cannot reveal creatures or their movements. This version of the spell works both indoors and underground.
 
+## THE:History of Shadowdale 
 ![Missing "shadowdale_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/shadowdale_encyclopedia.png)<br>
 **Charge abilities:** Farsight once per day
 
 When Farsight is cast, the caster is able to view an area of an unexplored map. After casting the spell, simply click on a section of the map that you want to view. For the duration of the spell, the caster can spy on that area, noting creatures and fortifications.
 
+## THE:History of Waterdeep
 ![Missing "waterdeep_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/waterdeep_encyclopedia.png)<br>
 **Charge abilities:** Detect Alignment
 
