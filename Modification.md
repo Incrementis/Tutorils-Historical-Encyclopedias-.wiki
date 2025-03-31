@@ -8,7 +8,12 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 # English 🇬🇧 
 ## THE:History of Drow, THE:History of the North, THE:History of Shadowdale and THE:History of Waterdeep
-![Missing "drow_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png)
+Every encyclopedia has its own text which is shown in the same Reading Sequence except that the sequnecs image per book is different depending on the topic of the encyclopedia. 
+<br><br>
+![Missing "drow_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png)<br>
+**Charge abilities:** Infravision once per day <br>
+Upon the casting of this spell the recipient gains the ability to see with infravision, just as an elf or a dwarf would. This effect lasts for the duration of the spell or until dispelled.<br>
+
 ![Missing "north_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/north_encyclopedia.png)
 ![Missing "shadowdale_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/shadowdale_encyclopedia.png)
 ![Missing "waterdeep_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/waterdeep_encyclopedia.png)
