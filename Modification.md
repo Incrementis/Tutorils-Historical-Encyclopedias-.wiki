@@ -33,10 +33,10 @@ When Farsight is cast, the caster is able to view an area of an unexplored map. 
 This Detect Alignment spell enables the Mage to exactly read the aura of all creature in area. When a character is hit by this spell, he will glow red if evil, green if good, and white(blue) if neutral.
 
 ## Description images
-* Description image consists of [2 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Drow_description_image.png)(THE:History of Drow)
-* Description image consists of [10 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/North_description_image.png)(THE:History of the North)
-* Description image consists of [13 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Shadowdale_description_image.png)(THE:History of Shadowdale)
-* Description image consists of [6 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Waterdeep_description_image.png)(THE:History of Waterdeep)
+* Description image consists of [2 smaller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Drow_description_image.png)(THE:History of Drow)
+* Description image consists of [10 smaller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/North_description_image.png)(THE:History of the North)
+* Description image consists of [13 smaller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Shadowdale_description_image.png)(THE:History of Shadowdale)
+* Description image consists of [6 smaller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Waterdeep_description_image.png)(THE:History of Waterdeep)
 
 ## Roleplaying Use Case
 You have reached the bandit camp alone. It was a longer search and trip than you anticipated, and you feel a bit exhausted, but not so much that you feel truly tired. One of the possible causes, you think, is the heavy encyclopedias you have carried along with you. "_I hope it was worth it!_", you think. Well, you will have to make their worth count. <br><br>
