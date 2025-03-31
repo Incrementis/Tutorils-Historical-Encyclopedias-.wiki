@@ -8,8 +8,7 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 # English 🇬🇧 
 ## THE:History of Drow, THE:History of the North, THE:History of Shadowdale and THE:History of Waterdeep
-Every encyclopedia has its own text which is shown in the same Reading Sequence except that the sequnecs image per book is different depending on the topic of the encyclopedia. 
-<br><br>
+
 ![Missing "drow_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png)<br>
 **Charge abilities:** Infravision once per day
 
@@ -36,8 +35,20 @@ This Detect Alignment spell enables the Mage to exactly read the aura of all cre
 * Description image consists of [13 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Shadowdale_description_image.png)(THE:History of Shadowdale)
 * Description image consists of [6 saller images](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Waterdeep_description_image.png)(THE:History of Waterdeep)
 
+## Roleplaying Use Case
+You have reached the bandit camp alone. It was a longer search and trip than you anticipated, and you feel a bit exhausted, but not so much that you feel truly tired. One of the possible causes, you think, is the heavy encyclopedias you have carried along with you. "_I hope it was worth it!_", you think. Well, you will have to make their worth count. <br><br>
+Time has passed since your search for the villains' main camp, and it is dark now. Unfortunately, your nature does not allow you to see well in the night. Naturally, your hand grasps the "**History of the Drow**" encyclopedia, and you focus to tap its magic, which allows you to see in the dark like a drow. Great, you can now see some of the bandits who are not far away; some are humans, others are hobgoblins.<br>
+Nevertheless, you realize that, not knowing how many possible foes you have between you and your main target, your hand grasps the second encyclopedia, "**History of Waterdeep**", to evoke its magic. A mainly reddish glow erupts from all creatures found in this area as a vision which also helps you to know how many of them are here. This is not good; there are too many to face them alone.<br>
+"_I need more information about the area._" you think, and use the last but not least encyclopedia, "**History of the North**", whose magic enlightens your knowledge about the area and its structure. With this, you are able to locate the largest building, which is possibly the bandit lord's home and thus your main target. <br>
+The last question arises in your mind: "_I need to know if the entrance is possibly guarded, and how heavily, if so!_", but there is nothing to worry about, as you already know that the magic of the "**History of Shadowdale**" encyclopedia's Farsight magic is the right call here.
 
-
+## Location
+### BGEE & SoD
+The items can be bought from the barkeeper in the Feldepost’s Inn within Beregost. The barkeeper sells the items directly from his stock (no dialogue options). Regular price is hundreds of gold per item.
+### BG2EE
+The items can be bought from Galoomp the Bookkeeper in Waukeen's Promenade within Atkatla. The bokkeeper sells the items directly from his stock (no dialogue options). Regular price is hundreds of gold per item.
+### IWDEE
+The items can be bought from Gerth in Kuldahar. The hobby historian sells the items directly from his stock (no dialogue options). Regular price is hundreds of gold per item.
 
 Click on the flag to read the English description: 
 
