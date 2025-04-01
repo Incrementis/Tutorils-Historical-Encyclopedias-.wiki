@@ -26,7 +26,7 @@ When Farsight is cast, the caster is able to view an area of an unexplored map. 
 
 ## THE:History of Waterdeep
 ![Missing "waterdeep_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/waterdeep_encyclopedia.png)<br>
-**Charge abilities:** Detect Alignment
+**Charge abilities:** Detect Alignment once per day
 
 This Detect Alignment spell enables the Mage to exactly read the aura of all creature in area. When a character is hit by this spell, he will glow red if evil, green if good, and white(blue) if neutral.
 
