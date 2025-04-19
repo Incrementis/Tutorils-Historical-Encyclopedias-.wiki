@@ -4,6 +4,7 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 # English 🇬🇧 
 ## THE:History of the Drow
+**Length of Reading Sequence:** 2 min 42 sec
 
 ![Missing "drow_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png)<br>
 The item can only be equipped in the left quick slot.
@@ -13,6 +14,8 @@ The item can only be equipped in the left quick slot.
 Upon the casting of this spell the recipient gains the ability to see with infravision, just as an elf or a dwarf would. This effect lasts for the duration of the spell or until dispelled.<br>
 
 ## THE:History of the North
+**Length of Reading Sequence:** 43 min 47 sec
+
 ![Missing "north_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/north_encyclopedia.png)<br>
 The item can only be equipped in the left quick slot.
 
@@ -20,7 +23,9 @@ The item can only be equipped in the left quick slot.
 
 The Clairvoyance spell empowers the wizard to see in his/her mind the geographical features and buildings of the region he/she is currently exploring. It extends to a great range, but cannot reveal creatures or their movements. This version of the spell works both indoors and underground.
 
-## THE:History of Shadowdale 
+## THE:History of Shadowdale
+**Length of Reading Sequence:** 20 min 40 sec
+
 ![Missing "shadowdale_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/shadowdale_encyclopedia.png)<br>
 The item can only be equipped in the left quick slot.
 
@@ -29,6 +34,8 @@ The item can only be equipped in the left quick slot.
 When Farsight is cast, the caster is able to view an area of an unexplored map. After casting the spell, simply click on a section of the map that you want to view. For the duration of the spell, the caster can spy on that area, noting creatures and fortifications.
 
 ## THE:History of Waterdeep
+**Length of Reading Sequence:** 24 min 31 sec
+
 ![Missing "waterdeep_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/waterdeep_encyclopedia.png)<br>
 The item can only be equipped in the left quick slot.
 
@@ -62,7 +69,8 @@ Click on the flag to read the English description:
 [🇬🇧](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/wiki/Modification#english-)
 
 # Deutsch 🇩🇪 
-## THE:Die Geschichte der Drow 
+## THE:Die Geschichte der Drow
+Dauer der Lesesequenz: 3 min 13 sec
 
 ![Missing "drow_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png)<br>
 Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
@@ -71,7 +79,9 @@ Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
 
 Das Wesen, auf das dieser Zauber angewandt wird, erhält für die Wirkungsdauer die Fähigkeit „Infravision“, d.h. es kann im Dunkeln ebenso gut wie Zwerge oder Elfen sehen.<br>
 
-## THE:Die Geschichte des Nordens 
+## THE:Die Geschichte des Nordens
+Dauer der Lesesequenz: 35 min 45 sec
+
 ![Missing "north_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/north_encyclopedia.png)<br>
 Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
 
@@ -79,7 +89,9 @@ Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
 
 Mithilfe dieses Zaubers kann der Anwender in seinen Gedanken sehen, wie das Gebiet aussieht, in dem er sich momentan aufhält. Der Zauber erfasst einen sehr großen Bereich, aber kann keine Wesen oder ihre Bewegungen aufdecken.
 
-## THE:Die Geschichte des Schattentals  
+## THE:Die Geschichte des Schattentals
+Dauer der Lesesequenz: 19 min 03 sec
+ 
 ![Missing "shadowdale_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/shadowdale_encyclopedia.png)<br>
 Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
 
@@ -87,7 +99,9 @@ Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
 
 Mithilfe von Fernsicht kann der Anwender einen noch nicht erforschten Teil der Karte einsehen. Klickt einfach auf jenen Teil der Karte, den Ihr einsehen wollt, nachdem Ihr den Zauber gewirkt habt. Während der Wirkungsdauer kann der Anwender das gewählte Gebiet ausspionieren. Auch die Wesen, die sich in dem Gebiet aufhalten, werden sichtbar.
 
-## THE:Die Geschichte von Tiefwasser 
+## THE:Die Geschichte von Tiefwasser
+Dauer der Lesesequenz: 24 min 37 sec
+
 ![Missing "waterdeep_encyclopedia.png"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/waterdeep_encyclopedia.png)<br>
 Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
 
