@@ -109,7 +109,7 @@ Der Gegenstand kann nur im linken Schnellslot ausgerüstet werden.
 
 Mithilfe dieses Zaubers kann der Anwender die Aura aller Wesen exakt analysieren. Wenn der Zauber erfolgreich gewirkt wird, leuchten böse Wesen rot, neutrale Wesen weiß(blau) und gute Wesen grün.
 
-## Description images
+## Beschreibungsbilder
 * Beschreibungsbild besteht aus [2 kleineren Bildern](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Drow_description_image.png)(THE:History of Drow)
 * Beschreibungsbild besteht aus [10 kleineren Bildern](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/North_description_image.png)(THE:History of the North)
 * Beschreibungsbild besteht aus [13 kleineren Bildern](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Description%20Images/Shadowdale_description_image.png)(THE:History of Shadowdale)
